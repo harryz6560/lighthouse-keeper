@@ -1,0 +1,25 @@
+# Local tools: Godot, Android signing files and the test key
+.tools/
+
+# Built apps (share these through GitHub Releases)
+build/
+*.apk
+*.aab
+*.ipa
+
+# Godot's cache, rebuilt when the project is opened
+.godot/
+
+# Signing keys and passwords
+*.keystore
+*.jks
+*.p12
+*.mobileprovision
+export_credentials.cfg
+
+# System and editor files
+.DS_Store
+Thumbs.db
+desktop.ini
+.vscode/
+.claude/settings.local.json
